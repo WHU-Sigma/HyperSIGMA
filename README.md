@@ -243,6 +243,8 @@ If you find our HyperSIGMA helpful, please give a ⭐ and cite it as follows:
 
 # 🎺 Statement
 
+Di Wang's independently authored contributions are licensed under [MITNC-1.0](LICENSE). The [original Apache License 2.0](LICENSES/Apache-2.0.txt) still applies to the joint work and other contributors' material it covers. Third-party code, the project website, datasets and model checkpoints retain their own terms.
+
 For any other questions please contact di.wang at [gmail.com](mailto:wd74108520@gmail.com) or [whu.edu.cn](mailto:d_wang@whu.edu.cn), and chengxi.han at [whu.edu.cn](mailto:chengxihan@whu.edu.cn).
 
 
